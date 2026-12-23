@@ -270,6 +270,7 @@ section { position: relative; z-index: 1; }
 .cert .ck svg { width: 16px; height: 16px; }
 .cert .cn { font-size: 14px; font-weight: 500; }
 .cert .ci { font-family: var(--mono); font-size: 11.5px; color: var(--faint); margin-top: 1px; }
+.cert-wip { font-family: var(--mono); font-size: 11.5px; color: var(--faint); margin-top: 16px; }
 
 /* ---------- Contact ---------- */
 .platform-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }

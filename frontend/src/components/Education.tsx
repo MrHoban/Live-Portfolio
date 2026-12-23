@@ -6,9 +6,6 @@ const certs = [
   { name: 'Azure Fundamentals (AZ-900)', issuer: 'Microsoft Certified' },
   { name: 'ConnectWise PSA Help Desk', issuer: 'ConnectWise Certification' },
   { name: 'Python Data Analytics & Data Structures', issuer: 'Python · Professional Certificate' },
-  { name: 'CompTIA Security+', issuer: 'In progress · target Dec 2026' },
-  { name: 'CompTIA Network+', issuer: 'In progress · target Dec 2026' },
-  { name: 'CompTIA A+', issuer: 'In progress · target Dec 2026' },
 ]
 
 export default function Education() {
@@ -42,8 +39,8 @@ export default function Education() {
                 <div className="em">Western Governors University · Expected late 2028</div>
                 <div className="ed">
                   Competency-based program covering network and application security, identity and
-                  access management, risk and compliance, and incident response — paired with the
-                  development background I already build with.
+                  access management, risk and compliance, and incident response — applied directly to
+                  the backends and systems I build.
                 </div>
               </div>
             </div>
@@ -62,6 +59,7 @@ export default function Education() {
                 </div>
               </div>
             ))}
+            <p className="cert-wip">Work in progress: CompTIA A+, Network+ &amp; Security+</p>
           </Reveal>
         </div>
       </div>

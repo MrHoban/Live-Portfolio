@@ -10,52 +10,54 @@ interface StackGroup {
 
 const groups: StackGroup[] = [
   {
-    num: '</>',
-    title: 'Frontend',
-    desc: 'Typed, component-driven interfaces — my primary focus.',
+    num: '{ }',
+    title: 'Backend & APIs',
+    desc: 'Python and Odoo in production every day, plus C#/.NET services.',
     chips: [
-      { label: 'TypeScript', lead: true },
-      { label: 'React', lead: true },
-      { label: 'JavaScript' },
-      { label: 'Tailwind' },
-      { label: 'Vite' },
-      { label: 'React Router' },
+      { label: 'Python', lead: true },
+      { label: 'Odoo / Odoo.sh', lead: true },
+      { label: 'REST APIs' },
+      { label: 'C#' },
+      { label: '.NET 8' },
+      { label: 'EF Core' },
+      { label: 'SQL Server' },
     ],
   },
   {
-    num: '{ }',
-    title: 'Backend',
-    desc: 'APIs, services, and data — C# and Java projects.',
+    num: '~#',
+    title: 'Applied Security',
+    desc: 'Run in production — and built into everything I ship.',
     chips: [
-      { label: 'C#', lead: true },
-      { label: 'Java', lead: true },
-      { label: '.NET 8' },
-      { label: 'EF Core' },
-      { label: 'REST APIs' },
-      { label: 'SQL Server' },
+      { label: 'Microsoft 365 Security', lead: true },
+      { label: 'Entra ID & MFA' },
+      { label: 'Active Directory' },
+      { label: 'Firewall Configuration' },
+      { label: 'Endpoint Protection' },
     ],
   },
   {
     num: '$_',
     title: 'Automation & Scripting',
-    desc: 'Removing the manual work in security and IT operations.',
+    desc: 'Removing the manual work from IT and business operations.',
     chips: [
       { label: 'PowerShell 7+', lead: true },
       { label: 'Python', lead: true },
-      { label: 'Java' },
+      { label: 'Bash' },
       { label: 'REST integrations' },
     ],
   },
   {
-    num: '⌁',
-    title: 'Cloud & Tooling',
-    desc: 'Where it runs and how it gets there.',
+    num: '</>',
+    title: 'Frontend & Cloud',
+    desc: 'Typed interfaces when a project needs a UI, and where it all runs.',
     chips: [
-      { label: 'Azure', lead: true },
+      { label: 'TypeScript', lead: true },
+      { label: 'React' },
+      { label: 'Tailwind' },
+      { label: 'Azure' },
       { label: 'Vercel' },
-      { label: 'Railway' },
-      { label: 'Git / GitHub' },
-      { label: 'VS Code' },
+      { label: 'Docker' },
+      { label: 'GitHub Actions' },
     ],
   },
 ]
@@ -76,8 +78,8 @@ export default function Stack() {
             </span>
             <h2 className="sec-title">The tools I build with</h2>
             <p className="sec-sub">
-              A full-stack toolkit — React frontends, C#/Java backends, and PowerShell and Python
-              automation.
+              Python backends and integrations, automation that removes manual work, and security
+              applied throughout.
             </p>
           </div>
         </Reveal>

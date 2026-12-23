@@ -10,34 +10,40 @@ const timeline = [
     body: 'Built my first computer with my dad — the spark for everything that followed.',
   },
   {
-    year: 'Age 13',
+    year: 'Age 12',
     title: 'First lines of code',
     body: 'Started in Roblox Lua, then taught myself Python — hooked on making things work.',
   },
   {
     year: 'High school',
-    title: 'C#/Java & JavaScript',
-    body: 'Moved into C#, Java, and JavaScript, building small apps and leaning into real programming.',
+    title: 'Learning it again',
+    body: 'Came back to programming with C#, Java, and JavaScript, building small apps and leaning into real programming.',
+  },
+  {
+    year: 'College',
+    title: 'Back in the classroom',
+    body: "Learned it again in college — and now I'm earning my B.S. in Cybersecurity & Information Assurance at WGU.",
   },
   {
     year: 'Now',
     title: 'Software Engineer',
-    body: 'Software Engineer at Nationwide Loan Consultants while earning my B.S. in Cybersecurity at WGU — securing systems and building the tooling that supports them.',
+    body: 'Software Engineer at Nationwide Loan Consultants — Python backends, our Odoo CRM, and both company websites, with security applied to everything I ship.',
   },
 ]
 
 const chips = [
-  { label: 'C#/Java', lead: true },
-  { label: 'ASP.NET Core', lead: true },
-  { label: '.NET 8' },
-  { label: 'EF Core' },
-  { label: 'TypeScript', lead: true },
-  { label: 'React', lead: true },
-  { label: 'JavaScript' },
-  { label: 'Tailwind' },
+  { label: 'Python', lead: true },
+  { label: 'Odoo / Odoo.sh', lead: true },
   { label: 'PowerShell', lead: true },
-  { label: 'Python' },
+  { label: 'REST APIs' },
+  { label: 'C#' },
+  { label: 'ASP.NET Core' },
+  { label: '.NET 8' },
   { label: 'SQL Server' },
+  { label: 'TypeScript' },
+  { label: 'React' },
+  { label: 'Microsoft 365 Security' },
+  { label: 'Entra ID' },
   { label: 'Azure' },
   { label: 'Git / GitHub' },
 ]
@@ -75,8 +81,9 @@ export default function AboutPage() {
                 maxWidth: '52ch',
               }}
             >
-              I build the systems and automations that keep things running — and I'm formalizing a
-              decade of self-taught engineering into a B.S. Cybersecurity degree at WGU.
+              I build the systems and automations that keep things running. I first learned to
+              program at 12, learned it again in high school and again in college, and now do it
+              full-time as a Software Engineer at Nationwide Loan Consultants.
             </p>
             <div className="hero-cta" style={{ marginTop: 24 }}>
               <Link className="btn btn-primary" to="/#contact">
@@ -98,16 +105,17 @@ export default function AboutPage() {
           <div className="prose">
             <h2>Who I am</h2>
             <p>
-              I'm a Software Engineer at Nationwide Loan Consultants and a Cybersecurity
-              student at WGU, with hands-on experience across enterprise IT infrastructure,
-              PowerShell automation, and MSP/NOC environments. As the company's sole security owner I manage
-              firewalls, Microsoft 365 security and retention policies, and endpoint protection —
-              and build the tools that keep the environment safe.
+              I'm a Software Engineer at Nationwide Loan Consultants, where I build Python
+              backends, customize our Odoo CRM, and handle the integrations and automations that
+              tie the business's systems together. I rebuilt the public websites for Nationwide and
+              The Borrowing Club, moving both off legacy PHP to Next.js, and contributed to the
+              company's CRM and Microsoft 365 migrations.
             </p>
             <p>
-              By night, I write code to automate the parts of the job that shouldn't need a human,
-              and I blend security with development: APIs, full-stack apps, and the tooling that
-              ties systems together.
+              Security isn't a separate job for me — it's part of how I build. I manage the
+              company's firewalls, Microsoft 365 security and retention policies, and endpoint
+              protection, and I'm earning a B.S. in Cybersecurity at WGU to go deeper. Before
+              this, I worked in an MSP NOC, automating alert response with PowerShell.
             </p>
             <p>
               When I'm not at a keyboard, I'm battling waves at the beach (and getting burnt by the
@@ -117,8 +125,9 @@ export default function AboutPage() {
           <div className="prose">
             <h2>How I got here</h2>
             <p>
-              I got into IT at 10, building my first PC with my father. At 13 I wrote my first code
-              in Roblox Lua, then moved to Python, and picked up C#, Java, and JavaScript in high school.
+              I got into IT at 10, building my first PC with my father. At 12 I wrote my first code
+              in Roblox Lua, then moved to Python. I came back to it in high school with C#, Java,
+              and JavaScript, and again in college.
             </p>
             <p>
               College was never the plan — my family didn't see the value in it. But the deeper I

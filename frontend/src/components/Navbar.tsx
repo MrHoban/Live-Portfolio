@@ -27,7 +27,7 @@ export default function Navbar() {
           <span className="ext">.dev</span>
         </Link>
 
-        <ul className={`nav-links ${open ? 'open' : ''}`}>
+        <ul id="nav-links" className={`nav-links ${open ? 'open' : ''}`}>
           {links.map((l) => (
             <li key={l.label}>
               <a href={l.href} onClick={() => setOpen(false)}>
@@ -57,7 +57,13 @@ export default function Navbar() {
           </li>
         </ul>
 
-        <button className="hamb" aria-label="Menu" onClick={() => setOpen((v) => !v)}>
+        <button
+          className="hamb"
+          aria-label="Menu"
+          aria-expanded={open}
+          aria-controls="nav-links"
+          onClick={() => setOpen((v) => !v)}
+        >
           <span />
           <span />
           <span />

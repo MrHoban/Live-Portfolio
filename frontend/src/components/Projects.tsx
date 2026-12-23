@@ -15,16 +15,38 @@ interface Project {
 }
 
 const featured = {
-  title: 'NOC Automation Lab',
+  title: 'AIOps Center',
   description:
-    'A PowerShell automation toolkit that correlates SentinelOne quarantine state, NinjaOne RMM health signals, and Acronis backup status into a single source of truth — built to mirror and solve real-world NOC workflows in an MSP environment. Designed with reusable modules, structured logging, and clean error handling.',
-  language: 'PowerShell',
-  langColor: '#5391d6',
-  tags: ['Automation', 'API Integration', 'Tooling'],
-  link: 'https://github.com/MrHoban/NOC-Automation-Lab',
+    'Multi-tenant IT operations platform — unified dashboard, alert engine, automation workflows, vector-search knowledge base, and a RAG-powered AI assistant. Security is designed in from the start: role-based access control and strict tenant isolation, with Docker for local development and GitHub Actions CI.',
+  language: 'TypeScript',
+  langColor: '#3178c6',
+  tags: ['Full-Stack', 'RBAC', 'Multi-Tenant', 'AI'],
+  link: 'https://github.com/MrHoban/aiops-center',
 }
 
 const projects: Project[] = [
+  {
+    title: 'Nationwide Loan Consultants',
+    description:
+      "Rebuilt the company's public website from its legacy PHP codebase as a prerendered Next.js app on Vercel — including all of its integrations and affiliate pages.",
+    language: 'Next.js',
+    langColor: '#ffffff',
+    tags: [],
+    link: 'https://nationwideloanconsultants.com',
+    linkLabel: '↗ nationwideloanconsultants.com',
+    live: true,
+  },
+  {
+    title: 'The Borrowing Club',
+    description:
+      'Migrated the loan-matching service’s public site off legacy PHP to Next.js on Vercel, and built all of its integrations and affiliate pages.',
+    language: 'Next.js',
+    langColor: '#ffffff',
+    tags: [],
+    link: 'https://theborrowingclub.com',
+    linkLabel: '↗ theborrowingclub.com',
+    live: true,
+  },
   {
     title: 'Betancourt & Co',
     description:
@@ -37,13 +59,23 @@ const projects: Project[] = [
     client: true,
   },
   {
-    title: 'AIOps Center',
+    title: 'Ticket Management System',
     description:
-      'Multi-tenant IT operations platform — unified dashboard, alert engine, automation workflows, vector-search knowledge base, and RAG-powered AI assistant. Built with RBAC, tenant isolation, Docker local dev, and GitHub Actions CI.',
-    language: 'TypeScript',
-    langColor: '#3178c6',
-    tags: ['Full-Stack', 'DevOps', 'AI'],
-    link: 'https://github.com/MrHoban/aiops-center',
+      'Full-stack Python ticketing system with a customer submission portal and staff dashboard — admin auth, full ticket lifecycle, and live status updates.',
+    language: 'Python',
+    langColor: '#4b8bbe',
+    tags: [],
+    link: 'https://github.com/MrHoban/ticket-management-system',
+    linkLabel: 'View source',
+  },
+  {
+    title: 'NOC Automation Lab',
+    description:
+      'PowerShell toolkit that correlates SentinelOne quarantine state, NinjaOne RMM health, and Acronis backup status into a single source of truth — reusable modules, structured logging, and explicit error handling.',
+    language: 'PowerShell',
+    langColor: '#5391d6',
+    tags: [],
+    link: 'https://github.com/MrHoban/NOC-Automation-Lab',
     linkLabel: 'View source',
   },
   {
@@ -56,36 +88,6 @@ const projects: Project[] = [
     link: 'https://joshuahoban.dev',
     linkLabel: '↗ joshuahoban.dev',
     live: true,
-  },
-  {
-    title: 'Ticket Management System',
-    description:
-      'Full-stack ticketing with a customer submission portal and staff dashboard — admin auth, full ticket lifecycle, and live status updates.',
-    language: 'Python',
-    langColor: '#4b8bbe',
-    tags: [],
-    link: 'https://github.com/MrHoban/ticket-management-system',
-    linkLabel: 'View source',
-  },
-  {
-    title: 'NovaWave Solutions',
-    description:
-      'A modern web app for managing and visualizing data, built with a component-driven JavaScript stack and a focus on clean, responsive UI.',
-    language: 'JavaScript',
-    langColor: '#f0db4f',
-    tags: [],
-    link: 'https://github.com/MrHoban/NovaWave-Solutions',
-    linkLabel: 'View source',
-  },
-  {
-    title: 'Medical Insurance Analysis',
-    description:
-      'A data-analysis project exploring the cost factors behind medical insurance using Python, Jupyter, and statistical methods — the work behind my Data Analytics certificate.',
-    language: 'Python',
-    langColor: '#4b8bbe',
-    tags: [],
-    link: 'https://github.com/MrHoban/Python-Syntax-Medical-Insurance-Project',
-    linkLabel: 'View source',
   },
 ]
 
@@ -105,7 +107,7 @@ export default function Projects() {
             </span>
             <h2 className="sec-title">Things I've built</h2>
             <p className="sec-sub">
-            Full-stack platforms, automation toolkits, and production-minded ops tooling.
+              Backend platforms, production sites, and automation tooling.
             </p>
           </div>
           <a className="sec-link" href="https://github.com/MrHoban" target="_blank" rel="noreferrer">

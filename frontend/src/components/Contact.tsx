@@ -11,13 +11,13 @@ const platforms = [
   {
     icon: <LinkedInIcon />,
     label: 'LinkedIn',
-    handle: 'in/joshuahoban',
+    handle: 'Joshua Hoban',
     href: 'https://www.linkedin.com/in/joshua-hoban-258641276/',
   },
   {
     icon: <InstagramIcon />,
     label: 'Instagram',
-    handle: '@mrhoban',
+    handle: '@mr.hoban',
     href: 'https://instagram.com/mr.hoban',
   },
 ]
@@ -33,7 +33,8 @@ export default function Contact() {
             </span>
             <h2 className="sec-title">Let's connect</h2>
             <p className="sec-sub" style={{ marginLeft: 'auto', marginRight: 'auto' }}>
-              Open to cybersecurity and development collaboration. Reach out on any platform.
+              Open to collaborating on backend, automation, and security-minded projects. Reach out
+              on any platform.
             </p>
           </div>
         </Reveal>

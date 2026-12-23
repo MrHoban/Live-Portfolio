@@ -2,7 +2,7 @@ import Reveal from './Reveal'
 
 const stats = [
   { value: '6', unit: '+', label: 'Years in IT' },
-  { value: '4', unit: '', label: 'Years Programming' },
+  { value: '9', unit: '', label: 'Years Programming' },
   { value: '4', unit: '', label: 'Certifications' },
   { value: 'B.S.', unit: '', label: 'Cybersecurity & IA · WGU' },
 ]
